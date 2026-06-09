@@ -1,0 +1,532 @@
+[
+    {
+        "codigo": "P001",
+        "nombre": "Leche Entera 1 Litro",
+        "descripcion": "Leche entera UHT de un litro",
+        "categoria": "Lácteos",
+        "marca": "Rica",
+        "tags": [
+            "leche",
+            "lacteos",
+            "desayuno"
+        ],
+        "especificaciones": {
+            "tipo": "entera",
+            "volumen": "1 litro"
+        },
+        "calificacion_promedio": 4.8,
+        "fecha_creacion": "2026-06-03 21:49:25.078000"
+    },
+    {
+        "codigo": "P002",
+        "nombre": "Arroz Selecto 5 Libras",
+        "descripcion": "Arroz blanco premium de 5 libras",
+        "categoria": "Alimentos",
+        "marca": "Campos",
+        "tags": [
+            "arroz",
+            "comida",
+            "canasta basica"
+        ],
+        "especificaciones": {
+            "peso": "5 libras",
+            "tipo": "blanco"
+        },
+        "calificacion_promedio": 4.6,
+        "fecha_creacion": "2026-06-03 21:49:25.078000"
+    },
+    {
+        "codigo": "P003",
+        "nombre": "Aceite Vegetal 128 oz",
+        "descripcion": "Aceite vegetal para cocinar",
+        "categoria": "Alimentos",
+        "marca": "Crisol",
+        "tags": [
+            "aceite",
+            "cocina",
+            "alimentos"
+        ],
+        "especificaciones": {
+            "volumen": "128 oz",
+            "tipo": "vegetal"
+        },
+        "calificacion_promedio": 4.7,
+        "fecha_creacion": "2026-06-03 21:49:25.078000"
+    },
+    {
+        "codigo": "P004",
+        "nombre": "Detergente Líquido 1 Galón",
+        "descripcion": "Detergente líquido para ropa",
+        "categoria": "Limpieza",
+        "marca": "Brillante",
+        "tags": [
+            "detergente",
+            "limpieza",
+            "ropa"
+        ],
+        "especificaciones": {
+            "volumen": "1 galón",
+            "uso": "ropa"
+        },
+        "calificacion_promedio": 4.4,
+        "fecha_creacion": "2026-06-03 21:49:25.078000"
+    },
+    {
+        "codigo": "P005",
+        "nombre": "Papel Higiénico 12 Rollos",
+        "descripcion": "Paquete familiar de papel higiénico",
+        "categoria": "Higiene",
+        "marca": "Suave",
+        "tags": [
+            "papel",
+            "higiene",
+            "baño"
+        ],
+        "especificaciones": {
+            "unidades": 12,
+            "tipo": "doble hoja"
+        },
+        "calificacion_promedio": 4.5,
+        "fecha_creacion": "2026-06-03 21:49:25.078000"
+    },
+    {
+        "codigo": "P006",
+        "nombre": "Café Molido 1 Libra",
+        "descripcion": "Café dominicano molido",
+        "categoria": "Bebidas",
+        "marca": "Santo Domingo",
+        "tags": [
+            "cafe",
+            "bebida",
+            "desayuno"
+        ],
+        "especificaciones": {
+            "peso": "1 libra",
+            "tipo": "molido"
+        },
+        "calificacion_promedio": 4.9,
+        "fecha_creacion": "2026-06-03 21:49:25.078000"
+    },
+    {
+        "codigo": "P007",
+        "nombre": "Jugo de Naranja 1 Litro",
+        "descripcion": "Jugo natural sabor naranja",
+        "categoria": "Bebidas",
+        "marca": "Del Valle",
+        "tags": [
+            "jugo",
+            "naranja",
+            "bebida"
+        ],
+        "especificaciones": {
+            "volumen": "1 litro",
+            "sabor": "naranja"
+        },
+        "calificacion_promedio": 4.3,
+        "fecha_creacion": "2026-06-03 21:49:25.078000"
+    },
+    {
+        "codigo": "P008",
+        "nombre": "Shampoo Anticaspa 400 ml",
+        "descripcion": "Shampoo para control de caspa",
+        "categoria": "Higiene",
+        "marca": "Clear",
+        "tags": [
+            "shampoo",
+            "higiene",
+            "cabello"
+        ],
+        "especificaciones": {
+            "volumen": "400 ml",
+            "uso": "cabello"
+        },
+        "calificacion_promedio": 4.2,
+        "fecha_creacion": "2026-06-03 21:49:25.078000"
+    },
+    {
+        "codigo": "P009",
+        "nombre": "Galletas de Chocolate",
+        "descripcion": "Galletas rellenas sabor chocolate",
+        "categoria": "Snacks",
+        "marca": "Dino",
+        "tags": [
+            "galletas",
+            "chocolate",
+            "snack"
+        ],
+        "especificaciones": {
+            "sabor": "chocolate",
+            "tipo": "rellenas"
+        },
+        "calificacion_promedio": 4.1,
+        "fecha_creacion": "2026-06-03 21:49:25.078000"
+    },
+    {
+        "codigo": "P010",
+        "nombre": "Agua Botella 16 oz",
+        "descripcion": "Agua purificada embotellada",
+        "categoria": "Bebidas",
+        "marca": "Planeta Azul",
+        "tags": [
+            "agua",
+            "bebida",
+            "hidratacion"
+        ],
+        "especificaciones": {
+            "volumen": "16 oz",
+            "tipo": "purificada"
+        },
+        "calificacion_promedio": 4.7,
+        "fecha_creacion": "2026-06-03 21:49:25.078000"
+    },
+    {
+        "codigo": "P001",
+        "nombre": "Leche Entera 1L",
+        "categoria": "Lácteos",
+        "marca": "Rica",
+        "calificacion_promedio": 4.8
+    },
+    {
+        "codigo": "P002",
+        "nombre": "Leche Descremada 1L",
+        "categoria": "Lácteos",
+        "marca": "Rica",
+        "calificacion_promedio": 4.5
+    },
+    {
+        "codigo": "P003",
+        "nombre": "Yogurt Natural",
+        "categoria": "Lácteos",
+        "marca": "Yoka",
+        "calificacion_promedio": 4.4
+    },
+    {
+        "codigo": "P004",
+        "nombre": "Queso Blanco",
+        "categoria": "Lácteos",
+        "marca": "Sosua",
+        "calificacion_promedio": 4.7
+    },
+    {
+        "codigo": "P005",
+        "nombre": "Mantequilla 250g",
+        "categoria": "Lácteos",
+        "marca": "Milly",
+        "calificacion_promedio": 4.6
+    },
+    {
+        "codigo": "P006",
+        "nombre": "Arroz Selecto 5lb",
+        "categoria": "Alimentos",
+        "marca": "Campos",
+        "calificacion_promedio": 4.9
+    },
+    {
+        "codigo": "P007",
+        "nombre": "Habichuelas Rojas",
+        "categoria": "Alimentos",
+        "marca": "Linda",
+        "calificacion_promedio": 4.3
+    },
+    {
+        "codigo": "P008",
+        "nombre": "Aceite Vegetal",
+        "categoria": "Alimentos",
+        "marca": "Crisol",
+        "calificacion_promedio": 4.7
+    },
+    {
+        "codigo": "P009",
+        "nombre": "Azúcar Crema",
+        "categoria": "Alimentos",
+        "marca": "Cristal",
+        "calificacion_promedio": 4.5
+    },
+    {
+        "codigo": "P010",
+        "nombre": "Sal Refinada",
+        "categoria": "Alimentos",
+        "marca": "Linda",
+        "calificacion_promedio": 4.2
+    },
+    {
+        "codigo": "P011",
+        "nombre": "Café Molido 1lb",
+        "categoria": "Bebidas",
+        "marca": "Santo Domingo",
+        "calificacion_promedio": 4.9
+    },
+    {
+        "codigo": "P012",
+        "nombre": "Jugo de Naranja",
+        "categoria": "Bebidas",
+        "marca": "Del Valle",
+        "calificacion_promedio": 4.4
+    },
+    {
+        "codigo": "P013",
+        "nombre": "Agua 16oz",
+        "categoria": "Bebidas",
+        "marca": "Planeta Azul",
+        "calificacion_promedio": 4.6
+    },
+    {
+        "codigo": "P014",
+        "nombre": "Refresco Cola",
+        "categoria": "Bebidas",
+        "marca": "Coca Cola",
+        "calificacion_promedio": 4.8
+    },
+    {
+        "codigo": "P015",
+        "nombre": "Té Frío",
+        "categoria": "Bebidas",
+        "marca": "Lipton",
+        "calificacion_promedio": 4.3
+    },
+    {
+        "codigo": "P016",
+        "nombre": "Papel Higiénico 12 Rollos",
+        "categoria": "Higiene",
+        "marca": "Suave",
+        "calificacion_promedio": 4.7
+    },
+    {
+        "codigo": "P017",
+        "nombre": "Shampoo Anticaspa",
+        "categoria": "Higiene",
+        "marca": "Clear",
+        "calificacion_promedio": 4.2
+    },
+    {
+        "codigo": "P018",
+        "nombre": "Jabón de Baño",
+        "categoria": "Higiene",
+        "marca": "Palmolive",
+        "calificacion_promedio": 4.5
+    },
+    {
+        "codigo": "P019",
+        "nombre": "Pasta Dental",
+        "categoria": "Higiene",
+        "marca": "Colgate",
+        "calificacion_promedio": 4.8
+    },
+    {
+        "codigo": "P020",
+        "nombre": "Enjuague Bucal",
+        "categoria": "Higiene",
+        "marca": "Listerine",
+        "calificacion_promedio": 4.6
+    },
+    {
+        "codigo": "P021",
+        "nombre": "Detergente Líquido",
+        "categoria": "Limpieza",
+        "marca": "Brillante",
+        "calificacion_promedio": 4.4
+    },
+    {
+        "codigo": "P022",
+        "nombre": "Cloro",
+        "categoria": "Limpieza",
+        "marca": "Clorox",
+        "calificacion_promedio": 4.5
+    },
+    {
+        "codigo": "P023",
+        "nombre": "Suavizante",
+        "categoria": "Limpieza",
+        "marca": "Downy",
+        "calificacion_promedio": 4.8
+    },
+    {
+        "codigo": "P024",
+        "nombre": "Desinfectante",
+        "categoria": "Limpieza",
+        "marca": "Lysol",
+        "calificacion_promedio": 4.7
+    },
+    {
+        "codigo": "P025",
+        "nombre": "Lavaplatos",
+        "categoria": "Limpieza",
+        "marca": "Axion",
+        "calificacion_promedio": 4.3
+    },
+    {
+        "codigo": "P026",
+        "nombre": "Galletas Chocolate",
+        "categoria": "Snacks",
+        "marca": "Dino",
+        "calificacion_promedio": 4.1
+    },
+    {
+        "codigo": "P027",
+        "nombre": "Papas Fritas",
+        "categoria": "Snacks",
+        "marca": "Lay's",
+        "calificacion_promedio": 4.8
+    },
+    {
+        "codigo": "P028",
+        "nombre": "Maní Salado",
+        "categoria": "Snacks",
+        "marca": "Victorina",
+        "calificacion_promedio": 4.4
+    },
+    {
+        "codigo": "P029",
+        "nombre": "Chocolate Barra",
+        "categoria": "Snacks",
+        "marca": "Hershey's",
+        "calificacion_promedio": 4.9
+    },
+    {
+        "codigo": "P030",
+        "nombre": "Palomitas Maíz",
+        "categoria": "Snacks",
+        "marca": "Act II",
+        "calificacion_promedio": 4.2
+    },
+    {
+        "codigo": "P031",
+        "nombre": "Pollo Entero",
+        "categoria": "Carnes",
+        "marca": "Cibao",
+        "calificacion_promedio": 4.7
+    },
+    {
+        "codigo": "P032",
+        "nombre": "Carne Molida",
+        "categoria": "Carnes",
+        "marca": "Nacional",
+        "calificacion_promedio": 4.6
+    },
+    {
+        "codigo": "P033",
+        "nombre": "Chuleta Ahumada",
+        "categoria": "Carnes",
+        "marca": "Induveca",
+        "calificacion_promedio": 4.5
+    },
+    {
+        "codigo": "P034",
+        "nombre": "Jamón Cocido",
+        "categoria": "Carnes",
+        "marca": "Induveca",
+        "calificacion_promedio": 4.8
+    },
+    {
+        "codigo": "P035",
+        "nombre": "Salchichas",
+        "categoria": "Carnes",
+        "marca": "Campesino",
+        "calificacion_promedio": 4.4
+    },
+    {
+        "codigo": "P036",
+        "nombre": "Manzana Roja",
+        "categoria": "Frutas",
+        "marca": "Importada",
+        "calificacion_promedio": 4.7
+    },
+    {
+        "codigo": "P037",
+        "nombre": "Banano",
+        "categoria": "Frutas",
+        "marca": "Local",
+        "calificacion_promedio": 4.5
+    },
+    {
+        "codigo": "P038",
+        "nombre": "Naranja",
+        "categoria": "Frutas",
+        "marca": "Local",
+        "calificacion_promedio": 4.6
+    },
+    {
+        "codigo": "P039",
+        "nombre": "Piña",
+        "categoria": "Frutas",
+        "marca": "Local",
+        "calificacion_promedio": 4.8
+    },
+    {
+        "codigo": "P040",
+        "nombre": "Uvas",
+        "categoria": "Frutas",
+        "marca": "Importada",
+        "calificacion_promedio": 4.7
+    },
+    {
+        "codigo": "P041",
+        "nombre": "Tomate",
+        "categoria": "Vegetales",
+        "marca": "Local",
+        "calificacion_promedio": 4.3
+    },
+    {
+        "codigo": "P042",
+        "nombre": "Lechuga",
+        "categoria": "Vegetales",
+        "marca": "Local",
+        "calificacion_promedio": 4.4
+    },
+    {
+        "codigo": "P043",
+        "nombre": "Zanahoria",
+        "categoria": "Vegetales",
+        "marca": "Local",
+        "calificacion_promedio": 4.6
+    },
+    {
+        "codigo": "P044",
+        "nombre": "Papa",
+        "categoria": "Vegetales",
+        "marca": "Local",
+        "calificacion_promedio": 4.5
+    },
+    {
+        "codigo": "P045",
+        "nombre": "Cebolla",
+        "categoria": "Vegetales",
+        "marca": "Local",
+        "calificacion_promedio": 4.4
+    },
+    {
+        "codigo": "P046",
+        "nombre": "Cereal Integral",
+        "categoria": "Desayuno",
+        "marca": "Kellogg's",
+        "calificacion_promedio": 4.7
+    },
+    {
+        "codigo": "P047",
+        "nombre": "Avena",
+        "categoria": "Desayuno",
+        "marca": "Quaker",
+        "calificacion_promedio": 4.8
+    },
+    {
+        "codigo": "P048",
+        "nombre": "Pan Integral",
+        "categoria": "Desayuno",
+        "marca": "Bimbo",
+        "calificacion_promedio": 4.5
+    },
+    {
+        "codigo": "P049",
+        "nombre": "Mermelada Fresa",
+        "categoria": "Desayuno",
+        "marca": "Smucker's",
+        "calificacion_promedio": 4.6
+    },
+    {
+        "codigo": "P050",
+        "nombre": "Miel Natural",
+        "categoria": "Desayuno",
+        "marca": "Apiario RD",
+        "calificacion_promedio": 4.9
+    }
+]

@@ -1,0 +1,457 @@
+[
+    {
+        "codigo_producto": "P001",
+        "supermercado": "Jumbo",
+        "precio": 85,
+        "stock": 40,
+        "fecha_actualizacion": "2026-06-03 21:49:39.158000"
+    },
+    {
+        "codigo_producto": "P001",
+        "supermercado": "La Sirena",
+        "precio": 88,
+        "stock": 35,
+        "fecha_actualizacion": "2026-06-03 21:49:39.158000"
+    },
+    {
+        "codigo_producto": "P001",
+        "supermercado": "Supermercado Nacional",
+        "precio": 92,
+        "stock": 25,
+        "fecha_actualizacion": "2026-06-03 21:49:39.158000"
+    },
+    {
+        "codigo_producto": "P002",
+        "supermercado": "Jumbo",
+        "precio": 245,
+        "stock": 60,
+        "fecha_actualizacion": "2026-06-03 21:49:39.158000"
+    },
+    {
+        "codigo_producto": "P002",
+        "supermercado": "La Sirena",
+        "precio": 239,
+        "stock": 50,
+        "fecha_actualizacion": "2026-06-03 21:49:39.158000"
+    },
+    {
+        "codigo_producto": "P002",
+        "supermercado": "Supermercado Nacional",
+        "precio": 255,
+        "stock": 30,
+        "fecha_actualizacion": "2026-06-03 21:49:39.158000"
+    },
+    {
+        "codigo_producto": "P003",
+        "supermercado": "Jumbo",
+        "precio": 485,
+        "stock": 20,
+        "fecha_actualizacion": "2026-06-03 21:49:39.158000"
+    },
+    {
+        "codigo_producto": "P003",
+        "supermercado": "La Sirena",
+        "precio": 475,
+        "stock": 22,
+        "fecha_actualizacion": "2026-06-03 21:49:39.158000"
+    },
+    {
+        "codigo_producto": "P003",
+        "supermercado": "Supermercado Nacional",
+        "precio": 499,
+        "stock": 18,
+        "fecha_actualizacion": "2026-06-03 21:49:39.158000"
+    },
+    {
+        "codigo_producto": "P004",
+        "supermercado": "Jumbo",
+        "precio": 350,
+        "stock": 15,
+        "fecha_actualizacion": "2026-06-03 21:49:39.158000"
+    },
+    {
+        "codigo_producto": "P004",
+        "supermercado": "La Sirena",
+        "precio": 345,
+        "stock": 19,
+        "fecha_actualizacion": "2026-06-03 21:49:39.158000"
+    },
+    {
+        "codigo_producto": "P004",
+        "supermercado": "Supermercado Nacional",
+        "precio": 360,
+        "stock": 12,
+        "fecha_actualizacion": "2026-06-03 21:49:39.158000"
+    },
+    {
+        "codigo_producto": "P005",
+        "supermercado": "Jumbo",
+        "precio": 295,
+        "stock": 80,
+        "fecha_actualizacion": "2026-06-03 21:49:39.158000"
+    },
+    {
+        "codigo_producto": "P005",
+        "supermercado": "La Sirena",
+        "precio": 285,
+        "stock": 70,
+        "fecha_actualizacion": "2026-06-03 21:49:39.158000"
+    },
+    {
+        "codigo_producto": "P005",
+        "supermercado": "Supermercado Nacional",
+        "precio": 310,
+        "stock": 45,
+        "fecha_actualizacion": "2026-06-03 21:49:39.158000"
+    },
+    {
+        "codigo_producto": "P001",
+        "supermercado": "Jumbo",
+        "precio": 85,
+        "stock": 40,
+        "fecha_actualizacion": "2026-06-05 20:02:29.433000"
+    },
+    {
+        "codigo_producto": "P002",
+        "supermercado": "La Sirena",
+        "precio": 90,
+        "stock": 35,
+        "fecha_actualizacion": "2026-06-05 20:02:29.433000"
+    },
+    {
+        "codigo_producto": "P003",
+        "supermercado": "Nacional",
+        "precio": 120,
+        "stock": 25,
+        "fecha_actualizacion": "2026-06-05 20:02:29.433000"
+    },
+    {
+        "codigo_producto": "P004",
+        "supermercado": "Jumbo",
+        "precio": 180,
+        "stock": 20,
+        "fecha_actualizacion": "2026-06-05 20:02:29.433000"
+    },
+    {
+        "codigo_producto": "P005",
+        "supermercado": "La Sirena",
+        "precio": 95,
+        "stock": 45,
+        "fecha_actualizacion": "2026-06-05 20:02:29.433000"
+    },
+    {
+        "codigo_producto": "P006",
+        "supermercado": "Nacional",
+        "precio": 245,
+        "stock": 60,
+        "fecha_actualizacion": "2026-06-05 20:02:29.433000"
+    },
+    {
+        "codigo_producto": "P007",
+        "supermercado": "Jumbo",
+        "precio": 110,
+        "stock": 30,
+        "fecha_actualizacion": "2026-06-05 20:02:29.433000"
+    },
+    {
+        "codigo_producto": "P008",
+        "supermercado": "La Sirena",
+        "precio": 475,
+        "stock": 22,
+        "fecha_actualizacion": "2026-06-05 20:02:29.433000"
+    },
+    {
+        "codigo_producto": "P009",
+        "supermercado": "Nacional",
+        "precio": 65,
+        "stock": 70,
+        "fecha_actualizacion": "2026-06-05 20:02:29.433000"
+    },
+    {
+        "codigo_producto": "P010",
+        "supermercado": "Jumbo",
+        "precio": 35,
+        "stock": 100,
+        "fecha_actualizacion": "2026-06-05 20:02:29.433000"
+    },
+    {
+        "codigo_producto": "P011",
+        "supermercado": "La Sirena",
+        "precio": 320,
+        "stock": 50,
+        "fecha_actualizacion": "2026-06-05 20:02:29.433000"
+    },
+    {
+        "codigo_producto": "P012",
+        "supermercado": "Nacional",
+        "precio": 75,
+        "stock": 45,
+        "fecha_actualizacion": "2026-06-05 20:02:29.433000"
+    },
+    {
+        "codigo_producto": "P013",
+        "supermercado": "Jumbo",
+        "precio": 25,
+        "stock": 120,
+        "fecha_actualizacion": "2026-06-05 20:02:29.433000"
+    },
+    {
+        "codigo_producto": "P014",
+        "supermercado": "La Sirena",
+        "precio": 55,
+        "stock": 90,
+        "fecha_actualizacion": "2026-06-05 20:02:29.433000"
+    },
+    {
+        "codigo_producto": "P015",
+        "supermercado": "Nacional",
+        "precio": 48,
+        "stock": 80,
+        "fecha_actualizacion": "2026-06-05 20:02:29.433000"
+    },
+    {
+        "codigo_producto": "P016",
+        "supermercado": "Jumbo",
+        "precio": 295,
+        "stock": 80,
+        "fecha_actualizacion": "2026-06-05 20:02:29.433000"
+    },
+    {
+        "codigo_producto": "P017",
+        "supermercado": "La Sirena",
+        "precio": 280,
+        "stock": 25,
+        "fecha_actualizacion": "2026-06-05 20:02:29.433000"
+    },
+    {
+        "codigo_producto": "P018",
+        "supermercado": "Nacional",
+        "precio": 45,
+        "stock": 150,
+        "fecha_actualizacion": "2026-06-05 20:02:29.433000"
+    },
+    {
+        "codigo_producto": "P019",
+        "supermercado": "Jumbo",
+        "precio": 125,
+        "stock": 100,
+        "fecha_actualizacion": "2026-06-05 20:02:29.433000"
+    },
+    {
+        "codigo_producto": "P020",
+        "supermercado": "La Sirena",
+        "precio": 185,
+        "stock": 40,
+        "fecha_actualizacion": "2026-06-05 20:02:29.433000"
+    },
+    {
+        "codigo_producto": "P021",
+        "supermercado": "Nacional",
+        "precio": 350,
+        "stock": 15,
+        "fecha_actualizacion": "2026-06-05 20:02:29.433000"
+    },
+    {
+        "codigo_producto": "P022",
+        "supermercado": "Jumbo",
+        "precio": 85,
+        "stock": 60,
+        "fecha_actualizacion": "2026-06-05 20:02:29.433000"
+    },
+    {
+        "codigo_producto": "P023",
+        "supermercado": "La Sirena",
+        "precio": 290,
+        "stock": 30,
+        "fecha_actualizacion": "2026-06-05 20:02:29.433000"
+    },
+    {
+        "codigo_producto": "P024",
+        "supermercado": "Nacional",
+        "precio": 240,
+        "stock": 28,
+        "fecha_actualizacion": "2026-06-05 20:02:29.433000"
+    },
+    {
+        "codigo_producto": "P025",
+        "supermercado": "Jumbo",
+        "precio": 95,
+        "stock": 55,
+        "fecha_actualizacion": "2026-06-05 20:02:29.433000"
+    },
+    {
+        "codigo_producto": "P026",
+        "supermercado": "La Sirena",
+        "precio": 40,
+        "stock": 120,
+        "fecha_actualizacion": "2026-06-05 20:02:29.433000"
+    },
+    {
+        "codigo_producto": "P027",
+        "supermercado": "Nacional",
+        "precio": 65,
+        "stock": 100,
+        "fecha_actualizacion": "2026-06-05 20:02:29.433000"
+    },
+    {
+        "codigo_producto": "P028",
+        "supermercado": "Jumbo",
+        "precio": 55,
+        "stock": 90,
+        "fecha_actualizacion": "2026-06-05 20:02:29.433000"
+    },
+    {
+        "codigo_producto": "P029",
+        "supermercado": "La Sirena",
+        "precio": 110,
+        "stock": 70,
+        "fecha_actualizacion": "2026-06-05 20:02:29.433000"
+    },
+    {
+        "codigo_producto": "P030",
+        "supermercado": "Nacional",
+        "precio": 75,
+        "stock": 80,
+        "fecha_actualizacion": "2026-06-05 20:02:29.433000"
+    },
+    {
+        "codigo_producto": "P031",
+        "supermercado": "Jumbo",
+        "precio": 260,
+        "stock": 35,
+        "fecha_actualizacion": "2026-06-05 20:02:29.433000"
+    },
+    {
+        "codigo_producto": "P032",
+        "supermercado": "La Sirena",
+        "precio": 320,
+        "stock": 20,
+        "fecha_actualizacion": "2026-06-05 20:02:29.433000"
+    },
+    {
+        "codigo_producto": "P033",
+        "supermercado": "Nacional",
+        "precio": 285,
+        "stock": 18,
+        "fecha_actualizacion": "2026-06-05 20:02:29.433000"
+    },
+    {
+        "codigo_producto": "P034",
+        "supermercado": "Jumbo",
+        "precio": 215,
+        "stock": 25,
+        "fecha_actualizacion": "2026-06-05 20:02:29.433000"
+    },
+    {
+        "codigo_producto": "P035",
+        "supermercado": "La Sirena",
+        "precio": 135,
+        "stock": 40,
+        "fecha_actualizacion": "2026-06-05 20:02:29.433000"
+    },
+    {
+        "codigo_producto": "P036",
+        "supermercado": "Nacional",
+        "precio": 45,
+        "stock": 150,
+        "fecha_actualizacion": "2026-06-05 20:02:29.433000"
+    },
+    {
+        "codigo_producto": "P037",
+        "supermercado": "Jumbo",
+        "precio": 20,
+        "stock": 180,
+        "fecha_actualizacion": "2026-06-05 20:02:29.433000"
+    },
+    {
+        "codigo_producto": "P038",
+        "supermercado": "La Sirena",
+        "precio": 25,
+        "stock": 170,
+        "fecha_actualizacion": "2026-06-05 20:02:29.433000"
+    },
+    {
+        "codigo_producto": "P039",
+        "supermercado": "Nacional",
+        "precio": 85,
+        "stock": 70,
+        "fecha_actualizacion": "2026-06-05 20:02:29.433000"
+    },
+    {
+        "codigo_producto": "P040",
+        "supermercado": "Jumbo",
+        "precio": 145,
+        "stock": 60,
+        "fecha_actualizacion": "2026-06-05 20:02:29.433000"
+    },
+    {
+        "codigo_producto": "P041",
+        "supermercado": "La Sirena",
+        "precio": 35,
+        "stock": 130,
+        "fecha_actualizacion": "2026-06-05 20:02:29.433000"
+    },
+    {
+        "codigo_producto": "P042",
+        "supermercado": "Nacional",
+        "precio": 30,
+        "stock": 120,
+        "fecha_actualizacion": "2026-06-05 20:02:29.433000"
+    },
+    {
+        "codigo_producto": "P043",
+        "supermercado": "Jumbo",
+        "precio": 40,
+        "stock": 110,
+        "fecha_actualizacion": "2026-06-05 20:02:29.433000"
+    },
+    {
+        "codigo_producto": "P044",
+        "supermercado": "La Sirena",
+        "precio": 38,
+        "stock": 115,
+        "fecha_actualizacion": "2026-06-05 20:02:29.433000"
+    },
+    {
+        "codigo_producto": "P045",
+        "supermercado": "Nacional",
+        "precio": 42,
+        "stock": 105,
+        "fecha_actualizacion": "2026-06-05 20:02:29.433000"
+    },
+    {
+        "codigo_producto": "P046",
+        "supermercado": "Jumbo",
+        "precio": 260,
+        "stock": 35,
+        "fecha_actualizacion": "2026-06-05 20:02:29.433000"
+    },
+    {
+        "codigo_producto": "P047",
+        "supermercado": "La Sirena",
+        "precio": 195,
+        "stock": 45,
+        "fecha_actualizacion": "2026-06-05 20:02:29.433000"
+    },
+    {
+        "codigo_producto": "P048",
+        "supermercado": "Nacional",
+        "precio": 115,
+        "stock": 55,
+        "fecha_actualizacion": "2026-06-05 20:02:29.433000"
+    },
+    {
+        "codigo_producto": "P049",
+        "supermercado": "Jumbo",
+        "precio": 145,
+        "stock": 40,
+        "fecha_actualizacion": "2026-06-05 20:02:29.433000"
+    },
+    {
+        "codigo_producto": "P050",
+        "supermercado": "La Sirena",
+        "precio": 220,
+        "stock": 30,
+        "fecha_actualizacion": "2026-06-05 20:02:29.433000"
+    }
+]
